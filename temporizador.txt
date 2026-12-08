@@ -1,1 +1,2 @@
 // temporizador accesible (esqueleto)
+funcion iniciarTemporizador() { ... }
