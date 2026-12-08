@@ -1,0 +1,1 @@
+// temporizador accesible (esqueleto)
