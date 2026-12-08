@@ -1,1 +1,2 @@
 // modulo de perfiles de usuario (esqueleto)
+funcion crearPerfil() { ... }
