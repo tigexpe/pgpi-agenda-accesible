@@ -1,1 +1,3 @@
 // modulo de agenda del estudiante (esqueleto)
+funcion mostrarAgendaDiaria() { ... }
+funcion mostrarAgendaSemanal() { ... }
