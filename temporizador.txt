@@ -1,3 +1,4 @@
 // temporizador accesible (esqueleto)
 funcion iniciarTemporizador() { ... }
 funcion avisoTiempoRestante() { ... }
+fix: el aviso de tiempo no sonaba en silencio
