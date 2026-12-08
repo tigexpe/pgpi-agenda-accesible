@@ -1,2 +1,3 @@
 // temporizador accesible (esqueleto)
 funcion iniciarTemporizador() { ... }
+funcion avisoTiempoRestante() { ... }
