@@ -1,0 +1,3 @@
+// modelo de datos de usuario (esqueleto)
+clase Usuario { String id; }
+clase Usuario { preferencias; }
